@@ -1,6 +1,6 @@
-<h3>Desempenho</h3>
+### Desempenho
 | Endpoint           | Método     | Descrição                |Resposta de sucesso        | Resposta de erro |
-|--------------------|------------|--------------------------|--------------------------|
+|--------------------|------------|--------------------------|--------------------------|-------------------|
 | /api/performance  | POST | Cadastrar desempenho do aluno    |201| 400, 401, 404, 500 |
 | /api/performance/student/{id}  | GET| Obter desempenho individual do aluno    |200| 401, 404, 500 |
 | /api/performance/student/all | GET | Listar desempenho de todos os alunos | 200 | 401 |
