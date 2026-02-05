@@ -1,4 +1,4 @@
-```markdown
+
 # 🛠️ Configuração de Ambiente e Execução
 
 Este guia fornece as instruções necessárias para configurar e executar os serviços do ecossistema **SADT**.
@@ -13,7 +13,6 @@ Este guia fornece as instruções necessárias para configurar e executar os ser
    git clone [https://github.com/Integrador-Coorporativos/academic_service.git](https://github.com/Integrador-Coorporativos/academic_service.git)
    cd academic_service
 
-```
 
 2. **Configure o `.env`:**
 Crie o arquivo baseado no exemplo abaixo:
