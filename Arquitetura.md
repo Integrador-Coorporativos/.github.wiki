@@ -6,4 +6,4 @@
 
 ### C2 (Container)
 
-<img width="721" height="691" alt="C2(Container) drawio (4)" src="https://github.com/user-attachments/assets/43910c14-4fd1-4c7a-b91e-1db83fb5143a" />
+<img width="1871" height="700" alt="C2(Container) drawio (5)" src="https://github.com/user-attachments/assets/50cc1f87-3472-4632-aa46-e2b54a1c0b44" />
