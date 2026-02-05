@@ -9,3 +9,15 @@
 | /api/performance/class/all  | GET | Listar classificação de todas as turmas    |200 | 401 |
 
 ***
+
+### Avaliações
+| Endpoint           | Método     | Descrição                |Resposta de sucesso        | Resposta de erro |
+|--------------------|------------|--------------------------|--------------------------|-------------------|
+| /api/evaluations  | GET | Listar todas as avaliações    |200| 500 |
+| /api/evaluations  | POST| Criar nova avaliação para uma turma    |201| 400, 409, 500 |
+| /api/evaluations/{id} | GET | Buscar avaliação por ID | 200 | 404, 500 |
+| /api/evaluations/{id} | PUT | Atualizar avaliação existente | 200 | 400, 401, 404, 500 | 
+| /api/evaluations/{id} | DELETE | Excluir avaliação | 204 | 401, 404, 500 |
+| /api/evaluations/class/{id}  | GET | Listar avaliações de uma turma    |200 | 404, 500 |
+| /api/evaluations/dashboard/metrics | GET | Retornar métricas do dashboard | 200 | — |
+***
