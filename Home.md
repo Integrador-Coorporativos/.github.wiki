@@ -29,7 +29,7 @@ Aqui você encontrará todos os detalhes sobre a construção, funcionamento e m
 
 O projeto foi construído utilizando tecnologias modernas para garantir escalabilidade e segurança:
 
-* **Frontend:** React, Vite, Tailwind CSS.
+* **Frontend:** React(TypeScript), Vite.
 * **Backend:** Java 21, Spring Boot 3, Hibernate Envers (Auditoria).
 * **Segurança:** Keycloak (SSO/IAM).
 * **Mensageria:** RabbitMQ.
