@@ -70,3 +70,17 @@
 | /api/admin-panel/evaluation-periods/active | GET | Buscar período de avaliação ativo | 200 | 204, 401 |
 | /api/admin-panel/students | GET | Listar todos os alunos | 200 | 401| 
 | /api/admin-panel/professor | GET | Listar todos os professores | 200 | 401 |
+
+***
+
+##ImportAndReportService
+
+##Processamento de Planilhas
+| Endpoint           | Método     | Descrição                |Resposta de sucesso        | Resposta de erro |
+|--------------------|------------|--------------------------|--------------------------|-------------------|
+| /api/processing/uploadImage  | POST | Upload de imagem (.jpeg/.png) e salva em bucket com referência    |201| 400, 422, 500 |
+| /api/processing/uploadFile  | POST| Upload de planilha (.xlsx/.csv) e processamento para atualizar registros    |201| 400, 422, 500|
+| /api/processing/template | GET | Baixar template de planilha (.xlsx/.csv) | 200 | 500 |
+| /api/processing/imports | GET | Listar histórico de uploads/importações | 200 | 500| 
+| /api/processing/imports/{id} | GET | Buscar detalhes de uma importação específica | 200 | 404, 500|
+| /api/processing/imports/{id} | DELETE | Excluir registro do histórico de importação | 204 | 404, 500|
