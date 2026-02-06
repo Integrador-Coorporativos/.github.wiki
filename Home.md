@@ -1,21 +1,26 @@
 # 📚 SADT Wiki
-Bem-vindo à documentação do projeto SADT!
 
-# 🧭 Índice
-[Arquitetura](https://github.com/Integrador-Coorporativos/.github/wiki/Arquitetura)
+Bem-vindo à documentação oficial do **Sistema de Apoio ao Desempenho e Turmas (SADT)**. 
+Aqui você encontrará todos os detalhes sobre a construção, funcionamento e monitoramento do nosso ecossistema.
 
-[Auditoria, Logging e Backup](https://github.com/Integrador-Coorporativos/.github/wiki/Auditoria,-Logging-e-Backup)
+---
 
-[Caso de Uso](https://github.com/Integrador-Coorporativos/.github/wiki/Caso-de-Uso)
+## 🧭 Índice de Navegação
 
-[Configuração de Ambiente](https://github.com/Integrador-Coorporativos/.github/wiki/Configura%C3%A7%C3%A3o-de-Ambiente)
+### 🏁 Início
+* [Visão Geral](https://github.com/Integrador-Coorporativos/.github/wiki/Vis%C3%A3o-Geral) - Motivações, escopo e autores.
+* [Histórias de Usuário](https://github.com/Integrador-Coorporativos/.github/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio) - Requisitos sob a ótica do usuário.
+* [Caso de Uso](https://github.com/Integrador-Coorporativos/.github/wiki/Caso-de-Uso) - Fluxos principais do sistema.
 
-[Deploy e CI CD](https://github.com/Integrador-Coorporativos/.github/wiki/Deploy-e-CI-CD)
+### 🏗️ Arquitetura e Engenharia
+* [Arquitetura](https://github.com/Integrador-Coorporativos/.github/wiki/Arquitetura) - Desenho da solução e tecnologias.
+* [Endpoints](https://github.com/Integrador-Coorporativos/.github/wiki/Endpoints) - Mapa da API e documentação OpenAPI.
+* [Configuração de Ambiente](https://github.com/Integrador-Coorporativos/.github/wiki/Configura%C3%A7%C3%A3o-de-Ambiente) - Guia para rodar o projeto localmente.
 
-[Endpoints](https://github.com/Integrador-Coorporativos/.github/wiki/Endpoints)
+### 🚀 DevOps e Operação
+* [Deploy e CI CD](https://github.com/Integrador-Coorporativos/.github/wiki/Deploy-e-CI-CD) - Pipeline de automação e deploy no Easypanel.
+* [Auditoria, Logging e Backup](https://github.com/Integrador-Coorporativos/.github/wiki/Auditoria,-Logging-e-Backup) - Rastreabilidade e segurança dos dados.
+* [Observabilidade e Monitoramento](https://github.com/Integrador-Coorporativos/.github/wiki/Observabilidade-e-Monitoramento) - Painéis Grafana, Prometheus e Faro.
 
-[Histórias de Usuário](https://github.com/Integrador-Coorporativos/.github/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio)
-
-[Observabilidade e Monitoramento](https://github.com/Integrador-Coorporativos/.github/wiki/Observabilidade-e-Monitoramento)
-
-[Visão Geral](https://github.com/Integrador-Coorporativos/.github/wiki/Vis%C3%A3o-Geral)
+---
+> **Dica:** Se estiver acessando pela primeira vez, comece pela página de [[Visão Geral]].
