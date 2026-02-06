@@ -24,3 +24,18 @@ Aqui você encontrará todos os detalhes sobre a construção, funcionamento e m
 
 ---
 > **Dica:** Se estiver acessando pela primeira vez, comece pela página de [[Visão Geral]].
+
+## 🛠️ Stack Tecnológica
+
+O projeto foi construído utilizando tecnologias modernas para garantir escalabilidade e segurança:
+
+* **Frontend:** React, Vite, Tailwind CSS.
+* **Backend:** Java 21, Spring Boot 3, Hibernate Envers (Auditoria).
+* **Segurança:** Keycloak (SSO/IAM).
+* **Mensageria:** RabbitMQ.
+* **Banco de Dados:** PostgreSQL, Redis (Cache).
+* **Infraestrutura:** Docker, Easypanel, MinIO (Object Storage).
+* **Observabilidade:** Prometheus, Grafana, Grafana Faro (RUM).
+* **Qualidade e Testes:** * **Backend:** JUnit 5, Mockito.
+    * **Integração:** Testcontainers (para subir instâncias reais de Postgres/RabbitMQ nos testes).
+    * **Relatórios:** Jacoco (Cobertura de código).
