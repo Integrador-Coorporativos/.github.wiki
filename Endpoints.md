@@ -62,7 +62,7 @@
 
 ***
 
-###Painel de Controle
+### Painel de Controle
 | Endpoint           | Método     | Descrição                |Resposta de sucesso        | Resposta de erro |
 |--------------------|------------|--------------------------|--------------------------|-------------------|
 | /api/admin-panel/evaluation-periods/start  | POST | Iniciar novo ciclo de avaliação    |200| 400, 422, 500 |
@@ -73,9 +73,9 @@
 
 ***
 
-##ImportAndReportService
+## ImportAndReportService
 
-##Processamento de Planilhas
+## Processamento de Planilhas
 | Endpoint           | Método     | Descrição                |Resposta de sucesso        | Resposta de erro |
 |--------------------|------------|--------------------------|--------------------------|-------------------|
 | /api/processing/uploadImage  | POST | Upload de imagem (.jpeg/.png) e salva em bucket com referência    |201| 400, 422, 500 |
