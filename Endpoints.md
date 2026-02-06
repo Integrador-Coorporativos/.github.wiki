@@ -1,4 +1,5 @@
-##AcademicService
+## AcademicService
+
 ### Desempenho
 
 | Endpoint           | Método     | Descrição                |Resposta de sucesso        | Resposta de erro |
