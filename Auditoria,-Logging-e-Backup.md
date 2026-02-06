@@ -47,6 +47,10 @@ public class CustomRevisionEntity implements Serializable {
 
 **Funcionamento:** Sempre que um registro é criado, editado ou excluído, o sistema vincula o ID do usuário da sessão atual à revisão, permitindo Auditoria Reversa completa.
 
+### Modelo lógico de Auditoria
+<img width="1218" height="1309" alt="academic_db_data - audit diagram" src="https://github.com/user-attachments/assets/a49c5feb-dc2e-4c52-8b2e-a3ebe3fd9891" />
+
+
 ---
 
 ## 📝 2. Estratégia de Logging
